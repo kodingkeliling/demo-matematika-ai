@@ -7,7 +7,7 @@ tolong buat beberapa plans dalam format .md file di folder plans. aku ingin memb
 5. app ini tidak ada database, jadi hanya menyimpan di level localstorage saja. niat nya ini hanya membantu user ingin test matematika simple, jadi kalo urusan dia bisa liat jawaban di localstorage itu ga ada masalah.
 6. generate soal nya akan menggunakan integrasi ke platform dify dengan memberi prompt melalui payload key “request”, dan menggunakan env sebagai berikut:
 DIFY_HOST=https://api.dify.ai/v1
-DIFY_EXAMS_QUESTIONS_GENERATOR_TOKEN==app-56mWELAsQWAyXFMJ4bE34nJO
+DIFY_EXAMS_QUESTIONS_GENERATOR_TOKEN=
 7. frontend dan backend menggunakan next js v16
 8. component menggunakan untitled ui dan sudah saya install semua component nya, jadi anda tinggal menggunakan nya.
 9. gunakan konsep re-use components, hooks, dan stores.
