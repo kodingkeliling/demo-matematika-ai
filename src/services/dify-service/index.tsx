@@ -1,7 +1,7 @@
 import type { QuizSettings, Question } from '../../types/quiz';
 
-const DIFY_HOST = 'https://api.dify.ai/v1';
-const DIFY_API_KEY = 'app-56mWELAsQWAyXFMJ4bE34nJO';
+const DIFY_HOST = process.env.NEXT_PUBLIC_DIFY_HOST;
+const DIFY_API_KEY = process.env.NEXT_PUBLIC_DIFY_API_KEY;
 
 export interface DifyResponse {
     answer: string;
